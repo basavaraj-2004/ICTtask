@@ -1,0 +1,38 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  transition: background-color var(--transition-medium), color var(--transition-medium);
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+  transition: all var(--transition-medium);
+}
+
+/* Smooth page transitions */
+@media (prefers-reduced-motion: no-preference) {
+  .main-content {
+    animation: pageTransition 0.3s ease-out;
+  }
+}
+
+@keyframes pageTransition {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

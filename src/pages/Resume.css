@@ -1,0 +1,372 @@
+.resume-section {
+  min-height: calc(100vh - 80px);
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+}
+
+.resume-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  animation: slideUp 0.8s ease-out;
+}
+
+.page-title {
+  font-size: 2.8rem;
+  color: var(--text-primary);
+  margin: 0;
+  text-align: center;
+  font-weight: 800;
+  position: relative;
+  padding: 2rem 2rem 1rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.page-title::after {
+  display: none;
+}
+
+.resume-header {
+  text-align: center;
+  padding: 2rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.resume-header h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+  font-weight: 800;
+}
+
+.resume-subtitle {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+.resume-contact {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.resume-content {
+  padding: 2rem;
+}
+
+.resume-section-item {
+  margin-bottom: 2rem;
+}
+
+.resume-section-item:last-child {
+  margin-bottom: 0;
+}
+
+.resume-section-title {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  margin: 0 0 1.2rem 0;
+  font-weight: 700;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.resume-section-item p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin: 0 0 0.8rem 0;
+}
+
+.experience-item,
+.education-item {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.experience-item:last-child,
+.education-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.experience-header,
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.experience-item h4,
+.education-item h4 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin: 0;
+  font-weight: 700;
+  flex: 1;
+}
+
+.duration {
+  font-size: 0.9rem;
+  color: var(--primary-color);
+  font-style: italic;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.company,
+.institution {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.details {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.experience-list,
+.achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 0;
+}
+
+.experience-list li,
+.achievements-list li {
+  color: var(--text-secondary);
+  padding: 0.3rem 0 0.3rem 1.5rem;
+  position: relative;
+  margin: 0;
+}
+
+.experience-list li::before,
+.achievements-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.skills-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.skill-category-item {
+  padding: 0.8rem 1rem;
+  background: var(--bg-tertiary);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.skill-category-item strong {
+  color: var(--primary-color);
+}
+
+.resume-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  padding: 2rem;
+  border-top: 2px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-3px);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Print Styles */
+@media print {
+  .resume-section {
+    padding: 0;
+    background: white;
+  }
+
+  .resume-container {
+    border: none;
+    box-shadow: none;
+    max-width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .resume-actions {
+    display: none;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .resume-section {
+    padding: 5rem 1rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+    padding: 1.5rem 1.5rem 1rem;
+  }
+
+  .resume-header {
+    padding: 1.5rem;
+  }
+
+  .resume-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .resume-subtitle {
+    font-size: 1rem;
+  }
+
+  .resume-contact {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .resume-content {
+    padding: 1.5rem;
+  }
+
+  .resume-section-title {
+    font-size: 1.2rem;
+  }
+
+  .resume-actions {
+    padding: 1.5rem;
+    gap: 0.5rem;
+  }
+
+  .btn {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .resume-section {
+    padding: 4rem 0.5rem;
+  }
+
+  .resume-container {
+    border-radius: 0;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+    padding: 1rem 1rem 0.8rem;
+  }
+
+  .resume-header {
+    padding: 1rem;
+  }
+
+  .resume-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .resume-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .resume-contact {
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .resume-content {
+    padding: 1rem;
+  }
+
+  .resume-section-title {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .experience-header,
+  .education-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .duration {
+    font-size: 0.8rem;
+  }
+
+  .resume-actions {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
